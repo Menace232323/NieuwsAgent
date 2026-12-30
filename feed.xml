@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Mijn nieuwsfeed (test)</title>
+    <link>https://example.com/</link>
+    <description>Testfeed om de koppeling met mijn app te controleren</description>
+    <language>nl</language>
+    <item>
+      <title>Testbericht 1: de feed werkt</title>
+      <link>https://example.com/test-1</link>
+      <guid isPermaLink="false">test-1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Zie je dit in je app, dan is de koppeling gelukt.</description>
+    </item>
+    <item>
+      <title>Testbericht 2: speciale tekens é ë &amp; €</title>
+      <link>https://example.com/test-2</link>
+      <guid isPermaLink="false">test-2</guid>
+      <pubDate>Wed, 30 Dec 2026 09:05:00 +0100</pubDate>
+      <description>Controle of accenten en tekens goed worden weergegeven.</description>
+    </item>
+  </channel>
+</rss>
