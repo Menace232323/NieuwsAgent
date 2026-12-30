@@ -50,6 +50,7 @@ def main(invoer, pad="feed.xml", profiel="profiel.json"):
         ET.SubElement(item, "link").text = b["link"]
         ET.SubElement(item, "guid", isPermaLink="false").text = f"cul-{b['link']}#{sleutel(b['titel'])}"
         ET.SubElement(item, "description").text = f"{b['samenvatting']} (Bron: {b['bron']})"
+        ET.SubElement(item, "source", url=b["link"]).text = b["bron"]
         ET.SubElement(item, "pubDate").text = format_datetime(nu)
         ET.SubElement(item, "category").text = b["categorie"]
         toegevoegd.append(item)
