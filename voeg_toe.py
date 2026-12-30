@@ -3,13 +3,17 @@
 Gebruik: python3 voeg_toe.py nieuw.json
 Formaat: [{"categorie": "Muziek", "titel": "...", "link": "https://...",
            "samenvatting": "...", "bron": "..."}]
+Optioneel: "spotify" (link op https://open.spotify.com/) of "spotify_zoek" (zoekterm).
 """
 import json, re, sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
+from urllib.parse import quote
 
 CATEGORIEEN = {"Muziek", "Concerten", "Cabaret", "Films", "Series", "Boeken"}
+CUL = "https://github.com/Menace232323/NieuwsAgent/ns"
+ET.register_namespace("cul", CUL)
 
 
 def sleutel(titel):
@@ -51,6 +55,13 @@ def main(invoer, pad="feed.xml", profiel="profiel.json"):
         ET.SubElement(item, "guid", isPermaLink="false").text = f"cul-{b['link']}#{sleutel(b['titel'])}"
         ET.SubElement(item, "description").text = f"{b['samenvatting']} (Bron: {b['bron']})"
         ET.SubElement(item, "source", url=b["link"]).text = b["bron"]
+        spotify = b.get("spotify")
+        if not spotify and b.get("spotify_zoek"):
+            spotify = "https://open.spotify.com/search/" + quote(b["spotify_zoek"], safe="")
+        if spotify:
+            if not spotify.startswith("https://open.spotify.com/"):
+                sys.exit(f"Ongeldige Spotify-link: {b}")
+            ET.SubElement(item, f"{{{CUL}}}spotify").text = spotify
         ET.SubElement(item, "pubDate").text = format_datetime(nu)
         ET.SubElement(item, "category").text = b["categorie"]
         toegevoegd.append(item)

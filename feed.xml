@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:cul="https://github.com/Menace232323/NieuwsAgent/ns" version="2.0">
   <channel>
     <title>Mijn cultuurfeed</title>
     <link>https://github.com/Menace232323/NieuwsAgent</link>
@@ -20,6 +20,7 @@
       <guid isPermaLink="false">cul-https://distortedsoundmag.com/album-review-sometimes-i-feel-you-sometimes-i-dont-revnoir/#revnoir sometimes i feel you sometimes i don t</guid>
       <description>Dit is het debuutalbum van de Franse metalcoreband Revnoir, met een donkere, industriële klank en een gastbijdrage van Carpenter Brut. Distorted Sound gaf het op 22 december een 8 op een schaal van 10. Het album is uitgebracht door Arising Empire. (Bron: Distorted Sound)</description>
       <source url="https://distortedsoundmag.com/album-review-sometimes-i-feel-you-sometimes-i-dont-revnoir/">Distorted Sound</source>
+      <cul:spotify>https://open.spotify.com/album/6CwVdys0yJ7ytMG1bt9qAQ</cul:spotify>
       <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
       <category>Muziek</category>
     </item>

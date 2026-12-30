@@ -46,6 +46,20 @@ Links en bronnen
   of uitgeverspagina is.
 - Schrijf de naam van een bron altijd hetzelfde, bijvoorbeeld "Metacritic".
 
+Spotify
+- Alleen bij Muziek, en alleen als het bericht gaat over een album, ep of single
+  die al uit is. Niet bij tournees, concertfilms of aankondigingen.
+- Zoek de albumpagina op en vul "spotify" met
+  https://open.spotify.com/album/... (bij een single mag ook /track/...).
+  Laat alles vanaf het vraagteken weg.
+- Controleer de titel via https://open.spotify.com/oembed?url=<de link>.
+  Dat geeft alleen de titel, dus controleer de artiest op een andere manier,
+  bijvoorbeeld in het zoekresultaat of op de site van de artiest.
+- Geen link gevonden, of twijfel over titel of artiest? Vul dan "spotify_zoek"
+  met artiest en albumtitel, bijvoorbeeld
+  "Revnoir Sometimes I Feel You, Sometimes I Don't".
+- Verzin nooit een Spotify-link.
+
 Selectie
 - Streef naar spreiding: maximaal 4 berichten per categorie per dag.
 - Controleer elke dag alle zes categorieën, ook Series. Vul niets op als er
