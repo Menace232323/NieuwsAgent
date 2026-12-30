@@ -51,7 +51,8 @@
         "ios",
         "oneplus",
         "xiaomi",
-        "fairphone"
+        "fairphone",
+        "phone"
       ],
       "groot": [
         "announces",
@@ -83,7 +84,12 @@
         "overname",
         "verbod",
         "rechtbank",
-        "rechtszaak"
+        "rechtszaak",
+        "breach",
+        "hacker",
+        "gestolen",
+        "stopt",
+        "pulls"
       ]
     },
     "AI": {
@@ -132,7 +138,12 @@
         "overname",
         "verbod",
         "rechtbank",
-        "rechtszaak"
+        "rechtszaak",
+        "breach",
+        "hacker",
+        "gestolen",
+        "stopt",
+        "pulls"
       ]
     },
     "Cultuur": {
@@ -151,7 +162,9 @@
         "festival",
         "voorstelling",
         "musical",
-        "theater"
+        "theater",
+        "documentaire",
+        "bioscoop"
       ],
       "onderwerp": [],
       "groot": [],
@@ -165,6 +178,19 @@
         "reageert",
         "reageren",
         "fans"
+      ],
+      "samengesteld": [
+        "serie",
+        "series",
+        "film",
+        "films",
+        "concert",
+        "concerten",
+        "festival",
+        "voorstelling",
+        "musical",
+        "album",
+        "documentaire"
       ]
     }
   },

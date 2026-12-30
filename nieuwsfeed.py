@@ -60,6 +60,11 @@ def bevat(titel, woorden):
     return any(re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", titel, re.I) for w in woorden)
 
 
+def eindigt_op(titel, woorden):
+    """Herkent ook samenstellingen zoals 'hitserie' en 'theaterconcert'."""
+    return any(re.search(re.escape(w) + r"(?!\w)", titel, re.I) for w in woorden)
+
+
 def kernwoorden(titel):
     return {w for w in re.findall(r"\w+", titel.lower()) if len(w) > 1 and w not in STOP}
 
@@ -81,7 +86,7 @@ def kies(berichten, profiel):
                 continue
             past = not c["onderwerp"] or bevat(b["titel"], c["onderwerp"])
             belangrijk = len(bronnen) >= 2 or bevat(b["titel"], c["groot"])
-            if bevat(b["titel"], c["altijd"]) or (past and belangrijk):
+            if bevat(b["titel"], c["altijd"]) or eindigt_op(b["titel"], c.get("samengesteld", [])) or (past and belangrijk):
                 gekozen.append({**b, "categorie": naam})
                 break
     return gekozen
