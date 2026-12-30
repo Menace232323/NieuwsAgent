@@ -9,6 +9,22 @@ STOP = set("the a an and or of to in on for with is are be it its this that new 
            "de het een en of van op in voor met is zijn dat die nu nieuwe na bij aan".split())
 
 
+BRONNEN = {
+    "nrc.nl": ("NRC", "https://www.nrc.nl"),
+    "volkskrant.nl": ("de Volkskrant", "https://www.volkskrant.nl"),
+    "www.ad.nl": ("AD", "https://www.ad.nl"),
+    "pcgamer.com": ("PC Gamer", "https://www.pcgamer.com"),
+    "rockpapershotgun.com": ("Rock Paper Shotgun", "https://www.rockpapershotgun.com"),
+    "tweakers": ("Tweakers", "https://tweakers.net"),
+    "theverge.com": ("The Verge", "https://www.theverge.com"),
+    "arstechnica": ("Ars Technica", "https://arstechnica.com"),
+}
+
+
+def bronvermelding(feed_url):
+    return next((v for k, v in BRONNEN.items() if k in feed_url), (feed_url, feed_url))
+
+
 def lees_datum(tekst):
     if not tekst:
         return None
@@ -61,7 +77,7 @@ def kies(berichten, profiel):
             continue
         bronnen = {a["bron"] for a in berichten if a["groep"] == b["groep"] and zelfde(a["titel"], b["titel"])}
         for naam, c in profiel["categorieen"].items():
-            if c["groep"] != b["groep"]:
+            if c["groep"] != b["groep"] or bevat(b["titel"], c.get("niet", [])):
                 continue
             past = not c["onderwerp"] or bevat(b["titel"], c["onderwerp"])
             belangrijk = len(bronnen) >= 2 or bevat(b["titel"], c["groot"])
@@ -80,7 +96,9 @@ def oude_berichten(pad):
     for e in root.iter("item"):
         if (e.findtext("guid") or "").startswith("test-"):
             continue
-        uit.append({"titel": e.findtext("title").split("] ", 1)[-1], "link": e.findtext("link"),
+        bron = e.find("source")
+        uit.append({"krant": None if bron is None else (bron.text, bron.get("url")),
+                    "titel": e.findtext("title").split("] ", 1)[-1], "link": e.findtext("link"),
                     "datum": lees_datum(e.findtext("pubDate")), "categorie": e.findtext("category")})
     return uit
 
@@ -95,7 +113,9 @@ def schrijf(berichten, pad):
         item = ET.SubElement(kanaal, "item")
         ET.SubElement(item, "title").text = f"[{b['categorie']}] {b['titel']}"
         ET.SubElement(item, "link").text = b["link"]
-        ET.SubElement(item, "guid").text = b["link"]
+        ET.SubElement(item, "guid", isPermaLink="false").text = "cul-" + b["link"]
+        if b.get("krant"):
+            ET.SubElement(item, "source", url=b["krant"][1]).text = b["krant"][0]
         ET.SubElement(item, "pubDate").text = format_datetime(b["datum"])
         ET.SubElement(item, "category").text = b["categorie"]
     ET.indent(rss)
@@ -120,7 +140,7 @@ def main(haal=haal_op, pad="feed.xml"):
                          if nu - b["datum"] <= timedelta(days=profiel["max_leeftijd_dagen"])]
                 print(f"OK    {len(nieuw):3d} recente berichten  {url}")
                 gelukt += 1
-                berichten += [{**b, "groep": groep, "bron": url} for b in nieuw]
+                berichten += [{**b, "groep": groep, "bron": url, "krant": bronvermelding(url)} for b in nieuw]
             except Exception as fout:
                 print(f"FOUT  {url}: {fout}")
     if not gelukt:

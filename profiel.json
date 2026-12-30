@@ -2,32 +2,135 @@
   "max_leeftijd_dagen": 3,
   "bewaar_dagen": 14,
   "feeds": {
-    "games": ["https://www.pcgamer.com/rss/", "https://www.rockpapershotgun.com/feed"],
+    "games": [
+      "https://www.pcgamer.com/rss/",
+      "https://www.rockpapershotgun.com/feed"
+    ],
     "tech": [
-      "https://feeds.feedburner.com/tweakers/mixed",
+      "https://tweakers.net/feeds/mixed.xml",
       "https://www.theverge.com/rss/index.xml",
       "https://feeds.arstechnica.com/arstechnica/index"
+    ],
+    "cultuur": [
+      "https://www.nrc.nl/rss/",
+      "https://www.volkskrant.nl/cultuur-media/rss.xml",
+      "https://www.ad.nl/cultuur/rss.xml",
+      "https://www.ad.nl/series/rss.xml"
     ]
   },
   "categorieen": {
     "Games": {
       "groep": "games",
-      "altijd": ["fps", "first-person shooter", "puzzle game", "puzzle", "puzzel", "puzzelgame"],
+      "altijd": [
+        "fps",
+        "first-person shooter",
+        "puzzle game",
+        "puzzle",
+        "puzzel",
+        "puzzelgame"
+      ],
       "onderwerp": [],
-      "groot": ["release date", "launches", "out now", "announced", "revealed", "delayed"]
+      "groot": [
+        "release date",
+        "launches",
+        "out now",
+        "announced",
+        "revealed",
+        "delayed"
+      ]
     },
     "Telefoons": {
       "groep": "tech",
       "altijd": [],
-      "onderwerp": ["iphone", "galaxy", "pixel", "smartphone", "android", "ios", "oneplus", "xiaomi", "fairphone"],
-      "groot": ["announces", "announced", "unveils", "launches", "onthult", "presenteert", "kondigt"]
+      "onderwerp": [
+        "iphone",
+        "galaxy",
+        "pixel",
+        "smartphone",
+        "android",
+        "ios",
+        "oneplus",
+        "xiaomi",
+        "fairphone"
+      ],
+      "groot": [
+        "announces",
+        "announced",
+        "unveils",
+        "launches",
+        "onthult",
+        "presenteert",
+        "kondigt"
+      ]
     },
     "AI": {
       "groep": "tech",
       "altijd": [],
-      "onderwerp": ["ai", "openai", "chatgpt", "anthropic", "claude", "gemini", "copilot", "kunstmatige intelligentie"],
-      "groot": ["announces", "announced", "unveils", "launches", "onthult", "kondigt", "lawsuit", "regulation", "ai act", "breakthrough"]
+      "onderwerp": [
+        "ai",
+        "openai",
+        "chatgpt",
+        "anthropic",
+        "claude",
+        "gemini",
+        "copilot",
+        "kunstmatige intelligentie"
+      ],
+      "groot": [
+        "announces",
+        "announced",
+        "unveils",
+        "launches",
+        "onthult",
+        "kondigt",
+        "lawsuit",
+        "regulation",
+        "ai act",
+        "breakthrough"
+      ]
+    },
+    "Cultuur": {
+      "groep": "cultuur",
+      "altijd": [
+        "album",
+        "albums",
+        "film",
+        "films",
+        "serie",
+        "series",
+        "concert",
+        "concerten",
+        "tour",
+        "tournee",
+        "festival",
+        "voorstelling",
+        "musical",
+        "theater"
+      ],
+      "onderwerp": [],
+      "groot": [],
+      "niet": [
+        "jazz",
+        "klassiek",
+        "klassieke",
+        "funk",
+        "country"
+      ]
     }
   },
-  "negeer": ["deal", "deals", "discount", "sale", "korting", "aanbieding", "review", "how to", "guide", "wordle", "crossword", "answers", "hints"]
+  "negeer": [
+    "deal",
+    "deals",
+    "discount",
+    "sale",
+    "korting",
+    "aanbieding",
+    "review",
+    "how to",
+    "guide",
+    "wordle",
+    "crossword",
+    "answers",
+    "hints"
+  ]
 }
