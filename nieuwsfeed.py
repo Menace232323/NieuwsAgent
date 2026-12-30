@@ -148,6 +148,12 @@ def main(haal=haal_op, pad="feed.xml"):
     oud = [b for b in oude_berichten(pad) if nu - b["datum"] <= timedelta(days=profiel["bewaar_dagen"])]
     nieuw = [b for b in kies(berichten, profiel)
              if not any(b["link"] == o["link"] or zelfde(b["titel"], o["titel"]) for o in oud)]
+    in_feed = {b["link"] for b in oud + nieuw}
+    print("\nAFGEWEZEN (of dubbel):")
+    for b in sorted(berichten, key=lambda b: (b["groep"], b["bron"])):
+        if b["link"] not in in_feed:
+            print(f"  - {b['groep']} | {b['krant'][0]} | {b['titel']}")
+    print()
     schrijf(oud + nieuw, pad)
     print(f"{len(nieuw)} nieuwe berichten, {len(oud) + len(nieuw)} in de feed")
 

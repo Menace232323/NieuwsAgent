@@ -60,7 +60,30 @@
         "launches",
         "onthult",
         "presenteert",
-        "kondigt"
+        "kondigt",
+        "introduces",
+        "introducing",
+        "reveals",
+        "revealed",
+        "releases",
+        "confirms",
+        "confirmed",
+        "official",
+        "officially",
+        "acquires",
+        "ban",
+        "bans",
+        "court",
+        "lanceert",
+        "gelanceerd",
+        "aangekondigd",
+        "onthuld",
+        "komt met",
+        "officieel",
+        "overname",
+        "verbod",
+        "rechtbank",
+        "rechtszaak"
       ]
     },
     "AI": {
@@ -86,7 +109,30 @@
         "lawsuit",
         "regulation",
         "ai act",
-        "breakthrough"
+        "breakthrough",
+        "introduces",
+        "introducing",
+        "reveals",
+        "revealed",
+        "releases",
+        "confirms",
+        "confirmed",
+        "official",
+        "officially",
+        "acquires",
+        "ban",
+        "bans",
+        "court",
+        "lanceert",
+        "gelanceerd",
+        "aangekondigd",
+        "onthuld",
+        "komt met",
+        "officieel",
+        "overname",
+        "verbod",
+        "rechtbank",
+        "rechtszaak"
       ]
     },
     "Cultuur": {
@@ -114,7 +160,11 @@
         "klassiek",
         "klassieke",
         "funk",
-        "country"
+        "country",
+        "kijkers",
+        "reageert",
+        "reageren",
+        "fans"
       ]
     }
   },
