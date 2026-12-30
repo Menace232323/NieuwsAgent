@@ -1,2 +1,105 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Mijn cultuurfeed</title><link>https://github.com/Menace232323/NieuwsAgent</link><description>Persoonlijke culturele selectie</description><language>nl</language></channel></rss>
+<rss version="2.0">
+  <channel>
+    <title>Mijn cultuurfeed</title>
+    <link>https://github.com/Menace232323/NieuwsAgent</link>
+    <description>Persoonlijke culturele selectie</description>
+    <language>nl</language>
+    <item>
+      <title>[Muziek] The Cure brengt concertfilm Rock en Seine 2026 uit</title>
+      <link>https://www.sortiraparis.com/scenes/concert-musique/articles/362077-the-cure-son-concert-a-rock-en-seine-2026-bientot-disponible-sous-differents-formats</link>
+      <guid isPermaLink="false">cul-https://www.sortiraparis.com/scenes/concert-musique/articles/362077-the-cure-son-concert-a-rock-en-seine-2026-bientot-disponible-sous-differents-formats#the cure brengt concertfilm rock en seine 2026 uit</guid>
+      <description>De opname van het optreden van 30 augustus 2026 in Saint-Cloud, opnieuw gemonteerd, gemixt en geremasterd, verschijnt vanaf 21 april 2027 in verschillende formaten. De band kondigde dit op 20 december aan. (Bron: Sortiraparis)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Muziek</category>
+    </item>
+    <item>
+      <title>[Muziek] Revnoir – Sometimes I Feel You, Sometimes I Don't</title>
+      <link>https://distortedsoundmag.com/album-review-sometimes-i-feel-you-sometimes-i-dont-revnoir/</link>
+      <guid isPermaLink="false">cul-https://distortedsoundmag.com/album-review-sometimes-i-feel-you-sometimes-i-dont-revnoir/#revnoir sometimes i feel you sometimes i don t</guid>
+      <description>Metalcore-album dat Distorted Sound op 22 december met 8/10 beoordeelde; verschenen via Arising Empire. (Bron: Distorted Sound)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Muziek</category>
+    </item>
+    <item>
+      <title>[Concerten] Roadburn 2027 (Tilburg): Disfear en Setting toegevoegd</title>
+      <link>https://www.rockfreaks.net/news/59729</link>
+      <guid isPermaLink="false">cul-https://www.rockfreaks.net/news/59729#roadburn 2027 tilburg disfear en setting toegevoegd</guid>
+      <description>Roadburn voegde op 21 december het Zweedse Disfear en het Amerikaanse Setting toe aan de editie van 15 t/m 18 april 2027. Kaarten waren toen nog te koop (€92 tot €295, plus kosten). (Bron: Rockfreaks)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Concerten</category>
+    </item>
+    <item>
+      <title>[Cabaret] BORRELNOOTJEZ – MZE3ZE3 (Utrecht, 11 april 2027)</title>
+      <link>https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/mze3ze3-borrelnootjez</link>
+      <guid isPermaLink="false">cul-https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/mze3ze3-borrelnootjez#borrelnootjez mze3ze3 utrecht 11 april 2027</guid>
+      <description>Nieuw in de verkoop: zondag 11 april 2027 om 20.00 uur in de Grote Zaal van Stadsschouwburg Utrecht. (Bron: Stadsschouwburg Utrecht)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Cabaret</category>
+    </item>
+    <item>
+      <title>[Films] La Gradiva</title>
+      <link>https://www.metacritic.com/movie/la-gradiva/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/movie/la-gradiva/#la gradiva</guid>
+      <description>Franse scholieren op schoolreis in Napels en Pompeï raken in de ban van verlangen en woede; regie Marine Atlan. Metacritic 95, Amerikaanse release 18 december. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Films] Tender Loving Care</title>
+      <link>https://www.metacritic.com/pictures/december-2026-movie-preview-dune-avengers-behemoth-artificial-debut/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/pictures/december-2026-movie-preview-dune-avengers-behemoth-artificial-debut/#tender loving care</guid>
+      <description>Nieuwe film van Mike Leigh over een jeugdzorgmedewerker die bij haar beste vriendin intrekt terwijl haar ouders met eigen zorgen kampen. Metacritic 88; deze maand uitgebracht in de VS. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Films] To Hold a Mountain</title>
+      <link>https://www.metacritic.com/movie/to-hold-a-mountain/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/movie/to-hold-a-mountain/#to hold a mountain</guid>
+      <description>Documentair verhaal over een moeder en dochter in Montenegro die zich verzetten tegen een militair oefenterrein op hun weidegrond. Metacritic 84, Amerikaanse release 16 december. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Films] Clarissa</title>
+      <link>https://www.metacritic.com/movie/clarissa/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/movie/clarissa/#clarissa</guid>
+      <description>Een herinterpretatie van Mrs. Dalloway in Lagos, waar een gastvrouw tijdens een feest met haar verleden wordt geconfronteerd. Metacritic 83, Amerikaanse release 18 december. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Films] Tutu</title>
+      <link>https://www.metacritic.com/movie/tutu/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/movie/tutu/#tutu</guid>
+      <description>Documentaire over hoe Desmond Tutu een voorvechter van de onderdrukten werd, met zeldzaam archiefmateriaal. Metacritic 79, Amerikaanse release 18 december. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Films] Look Back</title>
+      <link>https://www.metacritic.com/movie/look-back-2026/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/movie/look-back-2026/#look back</guid>
+      <description>Hirokazu Kore-eda's speelfilmversie van de manga van Tatsuki Fujimoto over twee jonge tekenaars. Metacritic 77, Amerikaanse release 30 december. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Films] Artificial</title>
+      <link>https://www.metacritic.com/movie/artificial/</link>
+      <guid isPermaLink="false">cul-https://www.metacritic.com/movie/artificial/#artificial</guid>
+      <description>Luca Guadagnino over de strijd in Silicon Valley om de controle over kunstmatige intelligentie. Metacritic 75, beperkte Amerikaanse release 25 december, breder vanaf 8 januari. (Bron: Metacritic)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Films</category>
+    </item>
+    <item>
+      <title>[Boeken] Mark D. Freeman – Ravenous</title>
+      <link>https://bookshop.org/p/books/ravenous-mark-d-freeman/e9f8d672e0cb7126?ean=9781538781470</link>
+      <guid isPermaLink="false">cul-https://bookshop.org/p/books/ravenous-mark-d-freeman/e9f8d672e0cb7126?ean=9781538781470#mark d freeman ravenous</guid>
+      <description>Debuutroman, een ecothriller met horror en ijsberen, verschenen op 29 december. Auteur Andrew Liptak omschreef het vooraf als een soort Jaws met ijsberen. (Bron: Bookshop.org)</description>
+      <pubDate>Wed, 30 Dec 2026 21:14:48 +0000</pubDate>
+      <category>Boeken</category>
+    </item>
+  </channel>
+</rss>
