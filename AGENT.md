@@ -54,3 +54,11 @@ Selectie
   dezelfde film of hetzelfde concert niet nog eens melden onder een andere titel.
 - Meld iets alleen opnieuw bij echt nieuws, zoals een extra concert of de start
   van de kaartverkoop. Zeg dan in de titel wat er nieuw is.
+
+## Streamingdiensten
+
+- Loop elke run ook het nieuwe aanbod in Nederland na van Netflix, HBO Max,
+  Disney+, Prime Video, Apple TV+ en NPO Start: films, series en nieuwe seizoenen.
+- Meld ze alleen bij goede recensies, volgens `goed_beoordeeld` in `profiel.json`
+  (minimaal 4 van 5 sterren, of Metacritic 75 of hoger). Geen score gevonden
+  betekent niet melden.
