@@ -43,5 +43,24 @@
   "boeken": [
     "fictie",
     "science fiction"
-  ]
+  ],
+  "bronnen": {
+    "toelichting": "Raadpleeg deze bronnen elke run, naast vrij zoeken. Het zijn voorkeuren, geen beperking. Omzeil geen betaalmuren; kun je een recensie niet lezen, controleer de score dan via een openbare pagina (bijvoorbeeld filmpeil.nl) of neem het bericht niet op grond van die score op.",
+    "cabaret": [
+      "https://www.theater.nl/voorstellingen/cabaret",
+      "https://stadsschouwburg-utrecht.nl/agenda?genre=cabaret",
+      "Theater Kikker, Utrecht"
+    ],
+    "concerten": [
+      "https://www.theater.nl/concerten",
+      "https://www.tivolivredenburg.nl",
+      "https://www.podiuminfo.nl"
+    ],
+    "films_series_voorstellingen": [
+      "NRC",
+      "de Volkskrant",
+      "VPRO Cinema",
+      "https://filmpeil.nl"
+    ]
+  }
 }
